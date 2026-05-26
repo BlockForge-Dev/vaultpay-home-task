@@ -9,6 +9,7 @@
     "node": "hardhat node",
     "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
     "deploy:hardhat": "hardhat run scripts/deploy.ts",
+    "smoke:local": "hardhat run scripts/smoke-local.ts --network localhost",
     "frontend": "npm --prefix frontend run dev"
   },
   "devDependencies": {

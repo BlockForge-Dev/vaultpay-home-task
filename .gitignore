@@ -4,6 +4,7 @@ coverage/
 cache/
 artifacts/
 typechain-types/
+deployments/
 frontend/node_modules/
 frontend/dist/
 .DS_Store

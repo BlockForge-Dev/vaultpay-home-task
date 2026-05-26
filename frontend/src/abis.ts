@@ -38,6 +38,13 @@ export const tokenAbi = [
 export const vaultPayAbi = [
   {
     type: "function",
+    name: "nextPaymentId",
+    stateMutability: "view",
+    inputs: [],
+    outputs: [{ name: "", type: "uint256" }]
+  },
+  {
+    type: "function",
     name: "createPayment",
     stateMutability: "nonpayable",
     inputs: [
